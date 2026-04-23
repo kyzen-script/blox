@@ -6,7 +6,7 @@ local HttpService = game:GetService("HttpService")
 
 local Plr = Players.LocalPlayer
 
-if Settings.Translator == true then
+if false then
     pcall(function()
         _G.RedzTranslator = HttpService:JSONDecode(game:HttpGet("https://raw.githubusercontent.com/PlockScripts/newredz/refs/heads/main/NewTranslator/NewBloxFruits/NewPortuguese.json"))
     end)
